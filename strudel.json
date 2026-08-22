@@ -1,5 +1,5 @@
 {
-  "_base": "https://raw.githubusercontent.com/green-fleuron/bonkwave-samples-3/master/",
+  "_base": "https://raw.githubusercontent.com/green-fleuron/bonkwave-samples-3/main/",
   "bonk_bd": "bonk_bd/beth-dies-pillow-kick.wav",
   "bonk_perc": ["bonk_perc/beth-dies-bottle-bell.wav","bonk_perc/beth-dies-flim-flam.wav", "bonk_perc/beth-dies-pop.wav","bonk_perc/beth-dies-rattle-rattle.wav"],
   "misc": ["bonk_misc/beth-dies-mouthereal.wav", "bonk_misc/beth-dies-noisy-night.wav"]
